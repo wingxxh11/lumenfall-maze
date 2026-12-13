@@ -1,3 +1,10 @@
+// Lumenfall hand-in (Node 22, standard library only): the lantern-fox maze
+// game in game/ is plain static files a desktop browser loads offline, and
+// this program copies game/ plus the three screenshots to /output and writes
+// dossier.json with the vendored make.fun library, exactly as the sealed
+// scorer rebuilds it. The game itself lives in game/src (maze, state,
+// wardens, render, shots); this file only hands it in, deterministically:
+// same repository in, byte-identical dossier out, every run.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
